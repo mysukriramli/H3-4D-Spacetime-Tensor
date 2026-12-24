@@ -1,9 +1,123 @@
 {
   "metadata": {
-    "updated_at": "2026-12-24T11:38:01.126846+00:00",
-    "count": 784
+    "updated_at": "2026-12-24T18:52:13.248985+00:00",
+    "count": 781
   },
   "high_impact_cells": [
+    {
+      "tensor_coord": "86cb63ca7ffffff:CRUST_SHALLOW:2026-12-24T17:00:00Z",
+      "h3_index": "86cb63ca7ffffff",
+      "resolution": 6,
+      "latitude": -31.2808,
+      "longitude": 58.4175,
+      "depth_altitude_layer": "CRUST_SHALLOW",
+      "time_bucket_utc": "2026-12-24T17:00:00Z",
+      "event_type": "earthquake",
+      "magnitude": 5.0,
+      "content_hash": "2897feb03178f307896cb352cbcd6ff47fc9836348084ac74a8d0528cf211587",
+      "observed_at_utc": "2026-12-24T17:35:11.036000+00:00",
+      "feature_vector": [
+        5.0,
+        10.0,
+        385,
+        0.46
+      ]
+    },
+    {
+      "tensor_coord": "8676b4447ffffff:CRUST_SHALLOW:2026-12-24T16:00:00Z",
+      "h3_index": "8676b4447ffffff",
+      "resolution": 6,
+      "latitude": -5.5214,
+      "longitude": 152.1982,
+      "depth_altitude_layer": "CRUST_SHALLOW",
+      "time_bucket_utc": "2026-12-24T16:00:00Z",
+      "event_type": "earthquake",
+      "magnitude": 5.1,
+      "content_hash": "7561cb269508408d3e52d2ebf105ec5ff465f7b9da3ef99d35509159356cc9c9",
+      "observed_at_utc": "2026-12-24T16:59:57.192000+00:00",
+      "feature_vector": [
+        5.1,
+        10.0,
+        400,
+        0.89
+      ]
+    },
+    {
+      "tensor_coord": "863d331a7ffffff:CRUST_SHALLOW:2026-12-24T16:00:00Z",
+      "h3_index": "863d331a7ffffff",
+      "resolution": 6,
+      "latitude": 32.3667,
+      "longitude": 76.39,
+      "depth_altitude_layer": "CRUST_SHALLOW",
+      "time_bucket_utc": "2026-12-24T16:00:00Z",
+      "event_type": "earthquake",
+      "magnitude": 5.0,
+      "content_hash": "e937e58332d3f3ce2f44d933c6ef70dd132295a2e43dd4deacc7df96f4e1d7cf",
+      "observed_at_utc": "2026-12-24T16:23:53.844000+00:00",
+      "feature_vector": [
+        5.0,
+        10.0,
+        401,
+        1.03
+      ]
+    },
+    {
+      "tensor_coord": "86685b117ffffff:MANTLE_TRANSITION:2026-12-24T14:00:00Z",
+      "h3_index": "86685b117ffffff",
+      "resolution": 6,
+      "latitude": 5.6923,
+      "longitude": 126.344,
+      "depth_altitude_layer": "MANTLE_TRANSITION",
+      "time_bucket_utc": "2026-12-24T14:00:00Z",
+      "event_type": "earthquake",
+      "magnitude": 5.3,
+      "content_hash": "2420880138712e2de0545f5ce47633a7725b3bb4cad8bc28924e6d10e8dd4d61",
+      "observed_at_utc": "2026-12-24T14:37:12.397000+00:00",
+      "feature_vector": [
+        5.3,
+        114.92,
+        434,
+        1.1
+      ]
+    },
+    {
+      "tensor_coord": "868cdca77ffffff:CRUST_SHALLOW:2026-12-24T14:00:00Z",
+      "h3_index": "868cdca77ffffff",
+      "resolution": 6,
+      "latitude": -2.1893,
+      "longitude": 98.8987,
+      "depth_altitude_layer": "CRUST_SHALLOW",
+      "time_bucket_utc": "2026-12-24T14:00:00Z",
+      "event_type": "earthquake",
+      "magnitude": 5.2,
+      "content_hash": "42acd204711f412b9b128334a1475ce8598b9f2634c6655d97bc8546c656fdc4",
+      "observed_at_utc": "2026-12-24T14:22:39.831000+00:00",
+      "feature_vector": [
+        5.2,
+        10.0,
+        416,
+        0.91
+      ]
+    },
+    {
+      "tensor_coord": "86bac0ad7ffffff:MANTLE_DEEP:2026-12-24T12:00:00Z",
+      "h3_index": "86bac0ad7ffffff",
+      "resolution": 6,
+      "latitude": -25.8638,
+      "longitude": 179.2782,
+      "depth_altitude_layer": "MANTLE_DEEP",
+      "time_bucket_utc": "2026-12-24T12:00:00Z",
+      "event_type": "earthquake",
+      "magnitude": 5.0,
+      "content_hash": "4fcfe552c068be6f1fa3760458106bd8a4ae1a25b509147fb78953d0c5ed34e5",
+      "observed_at_utc": "2026-12-24T12:47:37.365000+00:00",
+      "feature_vector": [
+        5.0,
+        530.8,
+        385,
+        1.32
+      ]
+    },
     {
       "tensor_coord": "86b3000efffffff:CRUST_MID:2026-12-24T07:00:00Z",
       "h3_index": "86b3000efffffff",
@@ -306,177 +420,6 @@
         10.0,
         298,
         0.71
-      ]
-    },
-    {
-      "tensor_coord": "8665294cfffffff:CRUST_SHALLOW:2026-12-23T17:00:00Z",
-      "h3_index": "8665294cfffffff",
-      "resolution": 6,
-      "latitude": 1.6982,
-      "longitude": 99.1433,
-      "depth_altitude_layer": "CRUST_SHALLOW",
-      "time_bucket_utc": "2026-12-23T17:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 4.4,
-      "content_hash": "2b29a8a45d73509b55f958174679a70ffef9c8f7d5153acab366ac45ffaee017",
-      "observed_at_utc": "2026-12-23T17:13:14.769000+00:00",
-      "feature_vector": [
-        4.4,
-        10.0,
-        298,
-        1.07
-      ]
-    },
-    {
-      "tensor_coord": "86dd51387ffffff:CRUST_MID:2026-12-23T16:00:00Z",
-      "h3_index": "86dd51387ffffff",
-      "resolution": 6,
-      "latitude": -57.7781,
-      "longitude": -25.2217,
-      "depth_altitude_layer": "CRUST_MID",
-      "time_bucket_utc": "2026-12-23T16:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 5.3,
-      "content_hash": "2fed687050136f9465de660303000bb0d57989f08860171a2735552ae1277375",
-      "observed_at_utc": "2026-12-23T16:21:55.041000+00:00",
-      "feature_vector": [
-        5.3,
-        35.0,
-        432,
-        0.96
-      ]
-    },
-    {
-      "tensor_coord": "86b20ed67ffffff:MANTLE_TRANSITION:2026-12-23T15:00:00Z",
-      "h3_index": "86b20ed67ffffff",
-      "resolution": 6,
-      "latitude": -27.9537,
-      "longitude": -70.026,
-      "depth_altitude_layer": "MANTLE_TRANSITION",
-      "time_bucket_utc": "2026-12-23T15:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 4.9,
-      "content_hash": "2e8188639801b519623021f97632c0c0f493e91f7afbff79d956bb4159a73484",
-      "observed_at_utc": "2026-12-23T15:57:04.809000+00:00",
-      "feature_vector": [
-        4.9,
-        89.38,
-        369,
-        0.81
-      ]
-    },
-    {
-      "tensor_coord": "86cb63c17ffffff:CRUST_SHALLOW:2026-12-23T14:00:00Z",
-      "h3_index": "86cb63c17ffffff",
-      "resolution": 6,
-      "latitude": -31.2604,
-      "longitude": 58.4561,
-      "depth_altitude_layer": "CRUST_SHALLOW",
-      "time_bucket_utc": "2026-12-23T14:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 5.0,
-      "content_hash": "bc84d19fec8505a70f6f53873ecd79ce898a843c803fc1e366a4f4811f4a79d8",
-      "observed_at_utc": "2026-12-23T14:38:22.906000+00:00",
-      "feature_vector": [
-        5.0,
-        10.0,
-        385,
-        0.5
-      ]
-    },
-    {
-      "tensor_coord": "864919b67ffffff:CRUST_SHALLOW:2026-12-23T13:00:00Z",
-      "h3_index": "864919b67ffffff",
-      "resolution": 6,
-      "latitude": 19.567,
-      "longitude": -109.1358,
-      "depth_altitude_layer": "CRUST_SHALLOW",
-      "time_bucket_utc": "2026-12-23T13:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 4.3,
-      "content_hash": "7c46273ab806368e7ea70e710747725835df396ac2a213899783052703655851",
-      "observed_at_utc": "2026-12-23T13:36:43.256000+00:00",
-      "feature_vector": [
-        4.3,
-        10.0,
-        284,
-        0.56
-      ]
-    },
-    {
-      "tensor_coord": "86bac5297ffffff:MANTLE_DEEP:2026-12-23T13:00:00Z",
-      "h3_index": "86bac5297ffffff",
-      "resolution": 6,
-      "latitude": -26.1277,
-      "longitude": 178.5877,
-      "depth_altitude_layer": "MANTLE_DEEP",
-      "time_bucket_utc": "2026-12-23T13:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 4.5,
-      "content_hash": "cba7c7d806781f6354f5cba1271749cac4d91cfafe4419d5bf36f140821ce1e8",
-      "observed_at_utc": "2026-12-23T13:13:45.094000+00:00",
-      "feature_vector": [
-        4.5,
-        649.73,
-        312,
-        0.71
-      ]
-    },
-    {
-      "tensor_coord": "8600eca1fffffff:CRUST_SHALLOW:2026-12-23T13:00:00Z",
-      "h3_index": "8600eca1fffffff",
-      "resolution": 6,
-      "latitude": 86.0119,
-      "longitude": 29.3635,
-      "depth_altitude_layer": "CRUST_SHALLOW",
-      "time_bucket_utc": "2026-12-23T13:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 5.0,
-      "content_hash": "cd2fb749ca526ea3c7aed78d2d73a6f23ddb85967218bbd2d6bd8ef3e0cb532b",
-      "observed_at_utc": "2026-12-23T13:06:54.991000+00:00",
-      "feature_vector": [
-        5.0,
-        10.0,
-        385,
-        0.69
-      ]
-    },
-    {
-      "tensor_coord": "86165a957ffffff:CRUST_SHALLOW:2026-12-23T13:00:00Z",
-      "h3_index": "86165a957ffffff",
-      "resolution": 6,
-      "latitude": 51.732,
-      "longitude": 176.452,
-      "depth_altitude_layer": "CRUST_SHALLOW",
-      "time_bucket_utc": "2026-12-23T13:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 4.3,
-      "content_hash": "28280a144ccb0c8ab403e4a5321cef3c08ca166c4cdac9794de42d9e6a199166",
-      "observed_at_utc": "2026-12-23T13:01:43.370000+00:00",
-      "feature_vector": [
-        4.3,
-        10.0,
-        284,
-        0.8
-      ]
-    },
-    {
-      "tensor_coord": "86144c737ffffff:CRUST_SHALLOW:2026-12-23T12:00:00Z",
-      "h3_index": "86144c737ffffff",
-      "resolution": 6,
-      "latitude": 59.5424,
-      "longitude": 143.6868,
-      "depth_altitude_layer": "CRUST_SHALLOW",
-      "time_bucket_utc": "2026-12-23T12:00:00Z",
-      "event_type": "earthquake",
-      "magnitude": 4.5,
-      "content_hash": "d305f595218f49d6cf6ea5c6b485fe372713ab288e5398445be6ac7b46a2c395",
-      "observed_at_utc": "2026-12-23T12:02:52.275000+00:00",
-      "feature_vector": [
-        4.5,
-        10.0,
-        312,
-        0.66
       ]
     },
     {
